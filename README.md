@@ -18,7 +18,7 @@ The Bocchi the Rock frontend is the demo harness: every page exercises a differe
 </div>
 
 <p align="center">
-  <img src="docs/gifs/00-hero.gif" alt="Live demo: full Kessoku SERVER tour" width="960">
+  <img src="docs/gifs/00-hero.gif" alt="Live demo: full Kessoku SERVER tour" width="800">
 </p>
 <p align="center"><sub>Live split demo — full tour of the Kessoku SERVER demo deck.</sub></p>
 
@@ -69,7 +69,7 @@ docker compose down
 The first build takes a few minutes because the image installs the compiler, PHP-CGI, and Python. After that, no host dependencies are required.
 
 <p align="center">
-  <img src="docs/gifs/01-quick-start.gif" alt="Live demo: terminal to browser startup" width="960">
+  <img src="docs/gifs/01-quick-start.gif" alt="Live demo: terminal to browser startup" width="800">
 </p>
 <p align="center"><sub>Live split demo — Docker startup, health check, and first request.</sub></p>
 
@@ -105,7 +105,7 @@ Every page below is intentionally built around a server capability, not just a p
 The landing page is the Kessoku Band “main posting”: a zine-style page with images, tape, halftone textures, and a fixed navigation deck.
 
 <p align="center">
-  <img src="docs/gifs/02-landing.gif" alt="Landing page demo: static files, MIME types, chunked responses, and server logs" width="960">
+  <img src="docs/gifs/02-landing.gif" alt="Landing page demo: static files, MIME types, chunked responses, and server logs" width="800">
 </p>
 <p align="center"><sub>Live split demo — landing page on the left, real curl headers and server logs on the right.</sub></p>
 
@@ -136,12 +136,12 @@ index index.html;
 The Song Requests page is a real form that sends `multipart/form-data` to a Python CGI script. It accepts a fan name, song title, message, and optional attachment.
 
 <p align="center">
-  <img src="docs/gifs/03-song-request-form.gif" alt="Live demo: filling the song request form" width="960">
+  <img src="docs/gifs/03-song-request-form.gif" alt="Live demo: filling the song request form" width="800">
 </p>
 <p align="center"><sub>Live split demo — filling the form, submitting it, and watching the CGI request land.</sub></p>
 
 <p align="center">
-  <img src="docs/gifs/04-song-request-upload.gif" alt="Live demo: uploaded file served back from the CGI upload directory" width="960">
+  <img src="docs/gifs/04-song-request-upload.gif" alt="Live demo: uploaded file served back from the CGI upload directory" width="800">
 </p>
 <p align="center"><sub>Live split demo — the uploaded attachment served back by the C++ server.</sub></p>
 
@@ -171,12 +171,12 @@ Uploaded files land in `www/cgi-bin/uploads/` and are served back through the se
 The Equipment Room lists the files currently sitting in the CGI upload directory. Each file is rendered as a cassette tape with a “shred” button.
 
 <p align="center">
-  <img src="docs/gifs/05-equipment-list.gif" alt="Live demo: equipment room file listing" width="960">
+  <img src="docs/gifs/05-equipment-list.gif" alt="Live demo: equipment room file listing" width="800">
 </p>
 <p align="center"><sub>Live split demo — PHP CGI listing the upload directory.</sub></p>
 
 <p align="center">
-  <img src="docs/gifs/06-equipment-delete.gif" alt="Live demo: deleting a file with DELETE" width="960">
+  <img src="docs/gifs/06-equipment-delete.gif" alt="Live demo: deleting a file with DELETE" width="800">
 </p>
 <p align="center"><sub>Live split demo — DELETE removes a file, then the page reloads without it.</sub></p>
 
@@ -202,12 +202,12 @@ curl -X DELETE http://localhost:8080/cgi-bin/uploads/example.txt
 The Café page is a session-tracking demo. It stamps a cookie, validates it against a server-side “vault,” and lets you corrupt or wipe the state.
 
 <p align="center">
-  <img src="docs/gifs/07-session-cookie.gif" alt="Live demo: stamping a session cookie" width="960">
+  <img src="docs/gifs/07-session-cookie.gif" alt="Live demo: stamping a session cookie" width="800">
 </p>
 <p align="center"><sub>Live split demo — Set-Cookie, browser state, and the server-side session vault.</sub></p>
 
 <p align="center">
-  <img src="docs/gifs/08-session-validation.gif" alt="Live demo: corrupting and validating the session" width="960">
+  <img src="docs/gifs/08-session-validation.gif" alt="Live demo: corrupting and validating the session" width="800">
 </p>
 <p align="center"><sub>Live split demo — corrupting the cookie and watching vault validation fail.</sub></p>
 
@@ -231,7 +231,7 @@ curl -i 'http://localhost:8080/cgi-bin/session.py?action=stamp'
 Backstage scans `www/pages/` and builds a gallery of every themed error page: `400`, `403`, `404`, `405`, `408`, `413`, `500`, `501`, `504`, `505`, and friends.
 
 <p align="center">
-  <img src="docs/gifs/09-backstage-errors.gif" alt="Live demo: backstage error page gallery" width="960">
+  <img src="docs/gifs/09-backstage-errors.gif" alt="Live demo: backstage error page gallery" width="800">
 </p>
 <p align="center"><sub>Live split demo — CGI-generated gallery of every custom error page.</sub></p>
 
@@ -254,7 +254,7 @@ curl -i http://localhost:8080/cgi-bin/backstage.py
 The Test Bench is the control room: it links every demo route by capability, so you can walk through the server without remembering URLs.
 
 <p align="center">
-  <img src="docs/gifs/10-test-bench.gif" alt="Live demo: test bench routing matrix" width="960">
+  <img src="docs/gifs/10-test-bench.gif" alt="Live demo: test bench routing matrix" width="800">
 </p>
 <p align="center"><sub>Live split demo — the routing matrix that links every capability.</sub></p>
 
@@ -274,7 +274,7 @@ Short terminal/HTTP demos, separated from the website tour.
 ### Autoindex
 
 <p align="center">
-  <img src="docs/gifs/11-autoindex.gif" alt="Live demo: directory autoindex" width="960">
+  <img src="docs/gifs/11-autoindex.gif" alt="Live demo: directory autoindex" width="800">
 </p>
 <p align="center"><sub>Live split demo — autoindex over /folder/ and /sites/resources/.</sub></p>
 
@@ -286,7 +286,7 @@ curl http://localhost:8080/sites/resources/
 ### Redirect
 
 <p align="center">
-  <img src="docs/gifs/12-redirect.gif" alt="Live demo: 301 redirect" width="960">
+  <img src="docs/gifs/12-redirect.gif" alt="Live demo: 301 redirect" width="800">
 </p>
 <p align="center"><sub>Live split demo — 301 response, Location header, and browser following it.</sub></p>
 
@@ -297,7 +297,7 @@ curl -i http://localhost:8080/old
 ### Custom Error Pages
 
 <p align="center">
-  <img src="docs/gifs/13-error-pages.gif" alt="Live demo: custom error pages" width="960">
+  <img src="docs/gifs/13-error-pages.gif" alt="Live demo: custom error pages" width="800">
 </p>
 <p align="center"><sub>Live split demo — request a missing route and get the themed 404 page.</sub></p>
 
@@ -308,7 +308,7 @@ curl -i http://localhost:8080/does-not-exist
 ### Keep-Alive, Pipelining, and Chunked Responses
 
 <p align="center">
-  <img src="docs/gifs/14-keepalive-chunked.gif" alt="Live demo: keep-alive and chunked response" width="960">
+  <img src="docs/gifs/14-keepalive-chunked.gif" alt="Live demo: keep-alive and chunked response" width="800">
 </p>
 <p align="center"><sub>Live split demo — one reused connection, chunked responses, real curl trace.</sub></p>
 
@@ -319,7 +319,7 @@ curl -v http://localhost:8080/
 ### CGI Environment
 
 <p align="center">
-  <img src="docs/gifs/15-cgi-environment.gif" alt="Live demo: CGI environment variables" width="960">
+  <img src="docs/gifs/15-cgi-environment.gif" alt="Live demo: CGI environment variables" width="800">
 </p>
 <p align="center"><sub>Live split demo — CGI/1.1 environment variables echoed back by PHP.</sub></p>
 
@@ -336,7 +336,7 @@ curl -H 'Host: localhost' http://localhost:8080/
 ```
 
 <p align="center">
-  <img src="docs/gifs/16-virtual-hosts.gif" alt="Live demo: virtual host routing" width="960">
+  <img src="docs/gifs/16-virtual-hosts.gif" alt="Live demo: virtual host routing" width="800">
 </p>
 <p align="center"><sub>Live split demo — Host header routing to a second server block.</sub></p>
 
